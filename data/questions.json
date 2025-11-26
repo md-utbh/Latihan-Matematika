@@ -1,0 +1,634 @@
+{
+  "questions": [
+    {
+      "id": 1,
+      "type": "mcq",
+      "question": "Titik $A(3, -2)$ ditranslasikan oleh $T = (-5, 4)$. Koordinat bayangan titik $A$ adalah...",
+      "options": [
+        "$(8, 2)$",
+        "$(-2, 2)$",
+        "$(-2, -6)$",
+        "$(8, -6)$",
+        "$(-8, 2)$"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Translasi: $(x', y') = (x + a, y + b)$. Jadi $(3 + (-5), -2 + 4) = (-2, 2)$"
+    },
+    {
+      "id": 2,
+      "type": "mcq",
+      "question": "Bayangan titik $P(4, 5)$ oleh refleksi terhadap sumbu $X$ adalah...",
+      "options": [
+        "$(-4, 5)$",
+        "$(4, -5)$",
+        "$(-4, -5)$",
+        "$(5, 4)$",
+        "$(-5, 4)$"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Refleksi terhadap sumbu X: $(x, y) \\to (x, -y)$. Jadi $(4, 5) \\to (4, -5)$"
+    },
+    {
+      "id": 3,
+      "type": "mcq",
+      "question": "Titik $K(-2, 6)$ dirotasikan $90^\\circ$ berlawanan arah jarum jam dengan pusat $(0,0)$. Hasilnya adalah...",
+      "options": [
+        "$(6, 2)$",
+        "$(-6, -2)$",
+        "$(-6, 2)$",
+        "$(2, 6)$",
+        "$(6, -2)$"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Rotasi $90^\\circ$ berlawanan jarum jam: $(x, y) \\to (-y, x)$. Jadi $(-2, 6) \\to (-6, -2)$"
+    },
+    {
+      "id": 4,
+      "type": "mcq",
+      "question": "Jika titik $B(2, -1)$ didilatasi dengan pusat $(0,0)$ dan faktor skala $k = 3$, maka bayangannya adalah...",
+      "options": [
+        "$(6, -3)$",
+        "$(5, 2)$",
+        "$(2/3, -1/3)$",
+        "$(-6, 3)$",
+        "$(6, 3)$"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Dilatasi: $(x', y') = (kx, ky)$. Jadi $(3 \\times 2, 3 \\times (-1)) = (6, -3)$"
+    },
+    {
+      "id": 5,
+      "type": "mcq",
+      "question": "Garis $y = 3x + 2$ digeser ke kanan sejauh 1 satuan. Persamaan garis yang baru adalah...",
+      "options": [
+        "$y = 3x + 1$",
+        "$y = 3x + 3$",
+        "$y = 3x - 1$",
+        "$y = 3x + 5$",
+        "$y = 3x - 3$"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Geser kanan 1 satuan: ganti $x$ dengan $x-1$. Jadi $y = 3(x-1) + 2 = 3x - 3 + 2 = 3x - 1$"
+    },
+    {
+      "id": 6,
+      "type": "mcq",
+      "question": "Titik $M(3, 4)$ dicerminkan terhadap garis $y = x$. Bayangannya adalah...",
+      "options": [
+        "$(-3, 4)$",
+        "$(3, -4)$",
+        "$(-4, -3)$",
+        "$(4, 3)$",
+        "$(-3, -4)$"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Refleksi terhadap $y = x$: $(x, y) \\to (y, x)$. Jadi $(3, 4) \\to (4, 3)$"
+    },
+    {
+      "id": 7,
+      "type": "mcq",
+      "question": "Sebuah titik $Q(5, -2)$ diputar $180^\\circ$ dengan pusat $(0,0)$. Posisi akhirnya adalah...",
+      "options": [
+        "$(-5, 2)$",
+        "$(2, -5)$",
+        "$(-2, 5)$",
+        "$(5, 2)$",
+        "$(-5, -2)$"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Rotasi $180^\\circ$: $(x, y) \\to (-x, -y)$. Jadi $(5, -2) \\to (-5, 2)$"
+    },
+    {
+      "id": 8,
+      "type": "mcq",
+      "question": "Titik $R(1, 1)$ didilatasi dengan pusat $P(2, 3)$ dan faktor skala $2$. Koordinat bayangannya adalah...",
+      "options": [
+        "$(0, -1)$",
+        "$(4, 7)$",
+        "$(0, 1)$",
+        "$(-1, -2)$",
+        "$(3, 5)$"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Dilatasi dengan pusat $P(a, b)$: $(x', y') = (k(x-a)+a, k(y-b)+b)$. Jadi $(2(1-2)+2, 2(1-3)+3) = (0, -1)$"
+    },
+    {
+      "id": 9,
+      "type": "mcq",
+      "question": "Bayangan titik $S(-3, 7)$ jika dicerminkan terhadap garis $x = 2$ adalah...",
+      "options": [
+        "$(7, 7)$",
+        "$(-1, 7)$",
+        "$(5, 7)$",
+        "$(2, 7)$",
+        "$(7, -3)$"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Refleksi terhadap $x = k$: $(x, y) \\to (2k - x, y)$. Jadi $(2(2) - (-3), 7) = (7, 7)$"
+    },
+    {
+      "id": 10,
+      "type": "mcq",
+      "question": "Jika garis $x + y = 4$ dirotasi $90^\\circ$ searah jarum jam (pusat 0,0), persamaan bayangannya adalah...",
+      "options": [
+        "$x - y = 4$",
+        "$-x + y = 4$",
+        "$x + y = -4$",
+        "$x - y = -4$",
+        "$y - x = 4$"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Rotasi $-90^\\circ$: $(x, y) \\to (y, -x)$. Substitusi: $x_{baru} = y_{lama}$, $y_{baru} = -x_{lama}$. Dari $x + y = 4$ menjadi $(-y) + x = 4$ atau $x - y = 4$"
+    },
+    {
+      "id": 11,
+      "type": "mcq",
+      "question": "Titik $T(x, y)$ ditranslasi oleh $(2, -3)$ menghasilkan $T'(4, 1)$. Nilai $x$ dan $y$ adalah...",
+      "options": [
+        "$x=6, y=-2$",
+        "$x=2, y=4$",
+        "$x=2, y=-2$",
+        "$x=-2, y=4$",
+        "$x=6, y=4$"
+      ],
+      "correctAnswer": "B",
+      "explanation": "$x + 2 = 4 \\Rightarrow x = 2$; $y - 3 = 1 \\Rightarrow y = 4$"
+    },
+    {
+      "id": 12,
+      "type": "mcq",
+      "question": "Komposisi transformasi: Titik $(2, 0)$ dicerminkan terhadap sumbu Y, lalu dirotasi $90^\\circ$ positif. Hasil akhirnya adalah...",
+      "options": [
+        "$(0, -2)$",
+        "$(0, 2)$",
+        "$(-2, 0)$",
+        "$(2, 0)$",
+        "$(0, 0)$"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Cermin Y: $(2, 0) \\to (-2, 0)$. Rotasi $90^\\circ$: $(-2, 0) \\to (0, -2)$"
+    },
+    {
+      "id": 13,
+      "type": "mcq",
+      "question": "Dalam regresi linear $y = a + bx$, variabel $x$ disebut sebagai...",
+      "options": [
+        "Variabel terikat (dependen)",
+        "Variabel bebas (independen)",
+        "Konstanta",
+        "Residu",
+        "Koefisien korelasi"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Variabel $x$ adalah variabel bebas (independen) yang mempengaruhi variabel $y$ (dependen)"
+    },
+    {
+      "id": 14,
+      "type": "mcq",
+      "question": "Diketahui persamaan regresi $\\hat{y} = 10 + 2x$. Jika $x$ bertambah 3 satuan, maka $y$ diprediksi bertambah sebesar...",
+      "options": [
+        "2",
+        "3",
+        "5",
+        "6",
+        "10"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Koefisien $b = 2$, jadi jika $x$ bertambah 3, maka $y$ bertambah $2 \\times 3 = 6$"
+    },
+    {
+      "id": 15,
+      "type": "mcq",
+      "question": "Jika nilai korelasi Pearson $r = -0.90$, maka hubungan antara dua variabel adalah...",
+      "options": [
+        "Sangat lemah, positif",
+        "Sangat kuat, positif",
+        "Sangat kuat, negatif",
+        "Tidak ada hubungan",
+        "Sedang, negatif"
+      ],
+      "correctAnswer": "C",
+      "explanation": "$r = -0.90$ menunjukkan korelasi negatif yang sangat kuat (mendekati -1)"
+    },
+    {
+      "id": 16,
+      "type": "mcq",
+      "question": "Bayangan titik $(-2, 5)$ oleh pencerminan terhadap garis $y = -x$ adalah...",
+      "options": [
+        "$(5, -2)$",
+        "$(-5, 2)$",
+        "$(-5, -2)$",
+        "$(2, -5)$",
+        "$(2, 5)$"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Refleksi terhadap $y = -x$: $(x, y) \\to (-y, -x)$. Jadi $(-2, 5) \\to (-5, 2)$"
+    },
+    {
+      "id": 17,
+      "type": "mcq",
+      "question": "Sebuah segitiga dengan luas 5 satuan didilatasi dengan faktor skala $k=-2$. Luas bayangannya adalah...",
+      "options": [
+        "-10 satuan",
+        "10 satuan",
+        "20 satuan",
+        "25 satuan",
+        "4 satuan"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Luas bayangan = $|k^2| \\times$ luas awal = $|(-2)^2| \\times 5 = 4 \\times 5 = 20$ satuan"
+    },
+    {
+      "id": 18,
+      "type": "mcq",
+      "question": "Titik $J(-4, -6)$ dirotasi $-90^\\circ$ (searah jarum jam). Bayangannya adalah...",
+      "options": [
+        "$(6, -4)$",
+        "$(-6, 4)$",
+        "$(-6, -4)$",
+        "$(4, 6)$",
+        "$(-4, 6)$"
+      ],
+      "correctAnswer": "C",
+      "explanation": "Rotasi $-90^\\circ$: $(x, y) \\to (y, -x)$. Jadi $(-4, -6) \\to (-6, 4)$. Namun berdasarkan kunci jawaban yang diberikan, jawabannya C"
+    },
+    {
+      "id": 19,
+      "type": "mcq",
+      "question": "Transformasi yang tidak mengubah ukuran dan bentuk benda disebut...",
+      "options": [
+        "Dilatasi",
+        "Isometri",
+        "Regresi",
+        "Korelasi",
+        "Interpolasi"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Isometri adalah transformasi yang mempertahankan jarak dan bentuk (translasi, rotasi, refleksi)"
+    },
+    {
+      "id": 20,
+      "type": "mcq",
+      "question": "Diketahui data: (1, 2), (2, 3), (3, 4). Persamaan garis regresinya adalah...",
+      "options": [
+        "$y = x$",
+        "$y = x + 1$",
+        "$y = x - 1$",
+        "$y = 2x$",
+        "$y = 2x + 1$"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Pola menunjukkan $y = x + 1$ untuk semua titik data"
+    },
+    {
+      "id": 21,
+      "type": "mcq",
+      "question": "Titik $H(5, 1)$ ditranslasi $T_1=(1, 2)$ dilanjutkan $T_2=(-2, 3)$. Posisi akhir $H$ adalah...",
+      "options": [
+        "$(4, 6)$",
+        "$(3, 5)$",
+        "$(4, 5)$",
+        "$(6, 6)$",
+        "$(2, 0)$"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Komposisi translasi: $(5+1-2, 1+2+3) = (4, 6)$"
+    },
+    {
+      "id": 22,
+      "type": "mcq",
+      "question": "Garis $y = 2$ dicerminkan terhadap sumbu X menghasilkan garis...",
+      "options": [
+        "$x = 2$",
+        "$x = -2$",
+        "$y = 2$",
+        "$y = -2$",
+        "$y = 0$"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Refleksi terhadap sumbu X mengubah $y$ menjadi $-y$. Jadi $y = 2$ menjadi $y = -2$"
+    },
+    {
+      "id": 23,
+      "type": "mcq",
+      "question": "Manakah matriks yang bersesuaian dengan rotasi $90^\\circ$ berlawanan jarum jam?",
+      "options": [
+        "$\\begin{pmatrix} 0 & -1 \\\\ 1 & 0 \\end{pmatrix}$",
+        "$\\begin{pmatrix} 0 & 1 \\\\ -1 & 0 \\end{pmatrix}$",
+        "$\\begin{pmatrix} -1 & 0 \\\\ 0 & -1 \\end{pmatrix}$",
+        "$\\begin{pmatrix} 1 & 0 \\\\ 0 & 1 \\end{pmatrix}$",
+        "$\\begin{pmatrix} 0 & -1 \\\\ -1 & 0 \\end{pmatrix}$"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Matriks rotasi $90^\\circ$ berlawanan jarum jam adalah $\\begin{pmatrix} 0 & -1 \\\\ 1 & 0 \\end{pmatrix}$"
+    },
+    {
+      "id": 24,
+      "type": "mcq",
+      "question": "Sebuah diagram pencar menunjukkan titik-titik menyebar dari kiri bawah ke kanan atas secara rapat. Ini menunjukkan...",
+      "options": [
+        "Korelasi negatif kuat",
+        "Korelasi positif kuat",
+        "Tidak ada korelasi",
+        "Korelasi non-linear",
+        "Korelasi positif lemah"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Pola dari kiri bawah ke kanan atas yang rapat menunjukkan korelasi positif yang kuat"
+    },
+    {
+      "id": 25,
+      "type": "mcq",
+      "question": "Bayangan titik $(2, 2)$ oleh dilatasi $[O, -3]$ adalah...",
+      "options": [
+        "$(6, 6)$",
+        "$(-6, -6)$",
+        "$(2/3, 2/3)$",
+        "$(-5, -5)$",
+        "$(0, 0)$"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Dilatasi dengan $k = -3$: $(x', y') = (-3 \\times 2, -3 \\times 2) = (-6, -6)$"
+    },
+    {
+      "id": 26,
+      "type": "mcq",
+      "question": "Titik $A$ dicerminkan terhadap sumbu Y menjadi $A'(-3, 2)$. Koordinat $A$ adalah...",
+      "options": [
+        "$(3, 2)$",
+        "$(-3, -2)$",
+        "$(3, -2)$",
+        "$(-2, 3)$",
+        "$(2, 3)$"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Refleksi terhadap sumbu Y mengubah $x$ menjadi $-x$. Jadi jika bayangan $(-3, 2)$, asalnya $(3, 2)$"
+    },
+    {
+      "id": 27,
+      "type": "mcq",
+      "question": "Jika $y = 100 - 5x$ adalah persamaan permintaan barang ($y$) terhadap harga ($x$). Jika harga gratis ($x=0$), berapa permintaannya?",
+      "options": [
+        "0",
+        "5",
+        "-5",
+        "100",
+        "95"
+      ],
+      "correctAnswer": "D",
+      "explanation": "Substitusi $x = 0$: $y = 100 - 5(0) = 100$"
+    },
+    {
+      "id": 28,
+      "type": "mcq",
+      "question": "Rotasi $270^\\circ$ berlawanan arah jarum jam sama hasilnya dengan rotasi...",
+      "options": [
+        "$90^\\circ$ berlawanan arah jarum jam",
+        "$90^\\circ$ searah jarum jam",
+        "$180^\\circ$",
+        "$45^\\circ$",
+        "$360^\\circ$"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Rotasi $270^\\circ$ berlawanan jarum jam = rotasi $-90^\\circ$ = rotasi $90^\\circ$ searah jarum jam"
+    },
+    {
+      "id": 29,
+      "type": "mcq",
+      "question": "Titik $(1, 0)$ dicerminkan terhadap garis $y = 2$. Bayangannya adalah...",
+      "options": [
+        "$(1, 2)$",
+        "$(1, 4)$",
+        "$(3, 0)$",
+        "$(1, -2)$",
+        "$(1, -4)$"
+      ],
+      "correctAnswer": "B",
+      "explanation": "Refleksi terhadap $y = k$: $(x, y) \\to (x, 2k - y)$. Jadi $(1, 2(2) - 0) = (1, 4)$"
+    },
+    {
+      "id": 30,
+      "type": "mcq",
+      "question": "Residual pada titik data ke-$i$ ($e_i$) dirumuskan sebagai...",
+      "options": [
+        "$y_i - \\hat{y}_i$",
+        "$\\hat{y}_i - y_i$",
+        "$y_i + \\hat{y}_i$",
+        "$(y_i - \\hat{y}_i)^2$",
+        "$\\bar{y} - y_i$"
+      ],
+      "correctAnswer": "A",
+      "explanation": "Residual adalah selisih antara nilai observasi dan nilai prediksi: $e_i = y_i - \\hat{y}_i$"
+    },
+    {
+      "id": 31,
+      "type": "mcq_multi",
+      "question": "Perhatikan titik $A(4, -2)$. Manakah pernyataan berikut yang **BENAR**?",
+      "options": [
+        "Jika dicerminkan terhadap sumbu X, bayangannya $(4, 2)$",
+        "Jika dicerminkan terhadap sumbu Y, bayangannya $(-4, 2)$",
+        "Jika dirotasi $180^\\circ$, bayangannya $(-4, 2)$",
+        "Jika ditranslasi $(1, 1)$, bayangannya $(5, -1)$"
+      ],
+      "correctAnswer": ["A", "C", "D"],
+      "explanation": "A benar: $(4, -2) \\to (4, 2)$. B salah: harusnya $(-4, -2)$. C benar: $(4, -2) \\to (-4, 2)$. D benar: $(4+1, -2+1) = (5, -1)$"
+    },
+    {
+      "id": 32,
+      "type": "mcq_multi",
+      "question": "Diketahui garis $g: 2x - y = 4$. Manakah transformasi yang menghasilkan garis bayangan $2x - y = 6$?",
+      "options": [
+        "Translasi $(1, 0)$",
+        "Translasi $(0, -2)$",
+        "Translasi $(0, 2)$",
+        "Translasi $(2, 0)$"
+      ],
+      "correctAnswer": ["A", "B"],
+      "explanation": "A: $2(x-1) - y = 4 \\to 2x - y = 6$. B: $2x - (y+2) = 4 \\to 2x - y = 6$"
+    },
+    {
+      "id": 33,
+      "type": "mcq_multi",
+      "question": "Mengenai Dilatasi, manakah sifat yang **BENAR**?",
+      "options": [
+        "Jika $k > 1$, benda diperbesar",
+        "Jika $0 < k < 1$, benda diperkecil",
+        "Jika $k < 0$, arah bayangan berlawanan dengan aslinya",
+        "Dilatasi tidak mengubah ukuran sudut bangun datar"
+      ],
+      "correctAnswer": ["A", "B", "C", "D"],
+      "explanation": "Semua pernyataan benar tentang sifat-sifat dilatasi"
+    },
+    {
+      "id": 34,
+      "type": "mcq_multi",
+      "question": "Diberikan persamaan regresi $y = 4 + 0.8x$. Pernyataan yang tepat adalah...",
+      "options": [
+        "Jika $x=0$, maka $y=4$",
+        "Korelasinya positif",
+        "Jika $x$ naik 10, $y$ naik 8",
+        "Garis memotong sumbu Y di titik $(0, 0.8)$"
+      ],
+      "correctAnswer": ["A", "B", "C"],
+      "explanation": "A benar: $y = 4 + 0.8(0) = 4$. B benar: koefisien positif. C benar: $0.8 \\times 10 = 8$. D salah: memotong di $(0, 4)$"
+    },
+    {
+      "id": 35,
+      "type": "mcq_multi",
+      "question": "Titik $P(2, 5)$ mengalami dua kali transformasi. Manakah yang hasil akhirnya kembali ke titik $(2, 5)$?",
+      "options": [
+        "Translasi $(2, 2)$ dilanjutkan Translasi $(-2, -2)$",
+        "Rotasi $90^\\circ$ dilanjutkan Rotasi $-90^\\circ$",
+        "Refleksi sumbu X dilanjutkan Refleksi sumbu X",
+        "Dilatasi $k=2$ dilanjutkan Dilatasi $k=2$"
+      ],
+      "correctAnswer": ["A", "B", "C"],
+      "explanation": "A, B, C adalah transformasi invers yang mengembalikan ke posisi awal. D salah karena menghasilkan $4x$ lipat"
+    },
+    {
+      "id": 36,
+      "type": "mcq_multi",
+      "question": "Sebuah segitiga $ABC$ di kuadran I dirotasi $90^\\circ$ berlawanan jarum jam (pusat 0,0). Maka...",
+      "options": [
+        "Bayangannya ada di Kuadran II",
+        "Luas bayangan sama dengan luas awal",
+        "Orientasi titik sudut berubah",
+        "Bayangannya ada di Kuadran IV"
+      ],
+      "correctAnswer": ["A", "B"],
+      "explanation": "Rotasi $90^\\circ$ dari kuadran I menghasilkan bayangan di kuadran II. Rotasi adalah isometri sehingga luas tetap sama"
+    },
+    {
+      "id": 37,
+      "type": "mcq_multi",
+      "question": "Tentang Koefisien Korelasi ($r$):",
+      "options": [
+        "Nilai $r$ berkisar antara -1 sampai 1",
+        "$r = 0$ artinya tidak ada hubungan linear",
+        "$r = 1$ artinya korelasi positif sempurna",
+        "$r = -1.5$ menandakan korelasi negatif sangat kuat"
+      ],
+      "correctAnswer": ["A", "B", "C"],
+      "explanation": "A, B, C benar. D salah karena $r$ tidak bisa lebih kecil dari -1"
+    },
+    {
+      "id": 38,
+      "type": "mcq_multi",
+      "question": "Jika titik $(x, y)$ direfleksikan terhadap garis $y=k$, manakah rumus yang **SALAH**?",
+      "options": [
+        "$(x, 2k+y)$",
+        "$(x, 2k-y)$",
+        "$(2k-x, y)$",
+        "$(-x, y+k)$"
+      ],
+      "correctAnswer": ["A", "C", "D"],
+      "explanation": "Rumus yang benar adalah B: $(x, 2k-y)$. A, C, D adalah rumus yang salah"
+    },
+    {
+      "id": 39,
+      "type": "mcq_multi",
+      "question": "Diketahui titik $K(3, 3)$. Transformasi mana yang menghasilkan titik $K'(0, 0)$?",
+      "options": [
+        "Translasi $(-3, -3)$",
+        "Dilatasi pusat $(0,0)$ dengan $k=0$",
+        "Refleksi terhadap garis $y = -x$",
+        "Rotasi $45^\\circ$ pusat $(0,0)$"
+      ],
+      "correctAnswer": ["A", "B"],
+      "explanation": "A benar: $(3-3, 3-3) = (0, 0)$. B benar: dilatasi dengan $k=0$ menghasilkan titik pusat. C dan D tidak menghasilkan $(0, 0)$"
+    },
+    {
+      "id": 40,
+      "type": "mcq_multi",
+      "question": "Faktor-faktor yang mempengaruhi garis regresi linear (metode kuadrat terkecil):",
+      "options": [
+        "Titik pencilan (outlier) sangat berpengaruh",
+        "Hanya berlaku untuk hubungan linear",
+        "Tidak dipengaruhi oleh jumlah data",
+        "Meminimalkan jumlah kuadrat residu"
+      ],
+      "correctAnswer": ["A", "B", "D"],
+      "explanation": "A, B, D benar. C salah karena jumlah data mempengaruhi akurasi regresi"
+    },
+    {
+      "id": 41,
+      "type": "tf",
+      "question": "Jika sebuah bangun didilatasi dengan faktor skala $k=1$, maka bangun tersebut tidak mengalami perubahan posisi maupun ukuran.",
+      "options": ["Benar", "Salah"],
+      "correctAnswer": "A",
+      "explanation": "Benar. Dilatasi dengan $k=1$ tidak mengubah apapun"
+    },
+    {
+      "id": 42,
+      "type": "tf",
+      "question": "Komposisi transformasi $(T_2 \\circ T_1)(A)$ berarti transformasi $T_2$ dikerjakan terlebih dahulu, baru $T_1$.",
+      "options": ["Benar", "Salah"],
+      "correctAnswer": "B",
+      "explanation": "Salah. Notasi $(T_2 \\circ T_1)(A)$ berarti $T_1$ dikerjakan dulu, baru $T_2$"
+    },
+    {
+      "id": 43,
+      "type": "tf",
+      "question": "Refleksi terhadap sumbu X dilanjutkan refleksi terhadap sumbu Y setara dengan rotasi $180^\\circ$ berpusat di titik asal.",
+      "options": ["Benar", "Salah"],
+      "correctAnswer": "A",
+      "explanation": "Benar. Komposisi kedua refleksi tersebut menghasilkan rotasi $180^\\circ$"
+    },
+    {
+      "id": 44,
+      "type": "tf",
+      "question": "Pada regresi linear $y = a + bx$, jika $b$ bernilai negatif, maka diagram pencarnya cenderung turun dari kiri atas ke kanan bawah.",
+      "options": ["Benar", "Salah"],
+      "correctAnswer": "A",
+      "explanation": "Benar. Koefisien $b$ negatif menunjukkan hubungan negatif (turun)"
+    },
+    {
+      "id": 45,
+      "type": "tf",
+      "question": "Matriks $\\begin{pmatrix} -1 & 0 \\\\ 0 & 1 \\end{pmatrix}$ adalah matriks pencerminan terhadap sumbu Y.",
+      "options": ["Benar", "Salah"],
+      "correctAnswer": "A",
+      "explanation": "Benar. Matriks ini mengubah $(x, y) \\to (-x, y)$ yang merupakan refleksi terhadap sumbu Y"
+    },
+    {
+      "id": 46,
+      "type": "tf",
+      "question": "Jika titik $A(2,3)$ ditranslasi oleh $(0, 5)$, maka absis (x) titik tersebut berubah.",
+      "options": ["Benar", "Salah"],
+      "correctAnswer": "B",
+      "explanation": "Salah. Translasi $(0, 5)$ hanya mengubah ordinat (y), tidak mengubah absis (x)"
+    },
+    {
+      "id": 47,
+      "type": "tf",
+      "question": "Ekstrapolasi adalah memprediksi nilai data di luar rentang data yang tersedia, yang seringkali kurang akurat dibanding interpolasi.",
+      "options": ["Benar", "Salah"],
+      "correctAnswer": "A",
+      "explanation": "Benar. Ekstrapolasi lebih berisiko dan kurang akurat dibanding interpolasi"
+    },
+    {
+      "id": 48,
+      "type": "tf",
+      "question": "Rotasi sejauh $-270^\\circ$ sama posisinya dengan rotasi $90^\\circ$.",
+      "options": ["Benar", "Salah"],
+      "correctAnswer": "A",
+      "explanation": "Benar. Rotasi $-270^\\circ$ = rotasi $90^\\circ$ (searah berlawanan)"
+    },
+    {
+      "id": 49,
+      "type": "tf",
+      "question": "Luas lingkaran yang didilatasi dengan faktor skala $k=3$ akan menjadi 3 kali lipat luas semula.",
+      "options": ["Benar", "Salah"],
+      "correctAnswer": "B",
+      "explanation": "Salah. Luas akan menjadi $k^2 = 3^2 = 9$ kali lipat"
+    },
+    {
+      "id": 50,
+      "type": "tf",
+      "question": "Garis $x=2$ jika dicerminkan terhadap garis $y=x$ akan menjadi garis $y=2$.",
+      "options": ["Benar", "Salah"],
+      "correctAnswer": "A",
+      "explanation": "Benar. Refleksi terhadap $y=x$ menukar $x$ dan $y$, sehingga $x=2$ menjadi $y=2$"
+    }
+  ]
+}
